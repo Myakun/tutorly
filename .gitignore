@@ -1,0 +1,10 @@
+# Local, untracked agent context
+/AGENTS.local.md
+/CLAUDE.local.md
+
+# Local working files
+/var/local/
+
+# Secrets
+.env
+.env.local
